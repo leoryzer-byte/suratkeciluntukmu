@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Nameca Theresya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#ff8fc7; --deep:#9b2d70; --soft:#fff0f7; --gold:#ffe4a3; --glass:rgba(255,255,255,.13);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      min-height:100vh; overflow-x:hidden; color:#fff; font-family:'Poppins',sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(255,144,202,.35), transparent 25%),
+        radial-gradient(circle at 90% 20%, rgba(185,123,255,.27), transparent 30%),
+        radial-gradient(circle at 50% 100%, rgba(255,207,230,.19), transparent 35%),
+        linear-gradient(135deg,#150018 0%,#34113d 42%,#120019 100%);
+    }
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.7) 1px,transparent 1px);background-size:34px 34px;opacity:.08;z-index:0}
+    .screen{position:relative;z-index:2;min-height:100vh;padding:26px 18px;display:flex;align-items:center;justify-content:center}
+    .opening{position:fixed;inset:0;z-index:50;background:linear-gradient(145deg,#1a001f,#411149,#16001c);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:1s ease;overflow:hidden}
+    .opening.hide{opacity:0;visibility:hidden;transform:scale(1.03)}
+    .open-card{max-width:460px;width:100%;padding:42px 24px;border-radius:34px;background:linear-gradient(155deg,rgba(255,255,255,.19),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.24);box-shadow:0 25px 70px rgba(0,0,0,.38), inset 0 0 45px rgba(255,255,255,.05);backdrop-filter:blur(14px);position:relative;overflow:hidden}
+    .open-card::before{content:"🌸 🌷 💗 🌸 🌷";position:absolute;left:0;right:0;top:12px;letter-spacing:7px;font-size:24px;opacity:.75}.open-card::after{content:"🌷 🌸 💗 🌷 🌸";position:absolute;left:0;right:0;bottom:12px;letter-spacing:7px;font-size:24px;opacity:.75}
+    .script{font-family:'Great Vibes',cursive;font-size:48px;line-height:1.05;color:#ffd9ed;text-shadow:0 0 20px rgba(255,116,190,.55)}
+    .title{font-family:'Playfair Display',serif;font-size:28px;margin-top:16px;color:#fff}.subtitle{font-size:14px;line-height:1.8;margin:18px 0 30px;color:#ffeaf5}
+    button{border:0;border-radius:999px;padding:15px 27px;font-weight:700;color:white;background:linear-gradient(135deg,#ff72b6,#c84b9c,#ffb1d9);box-shadow:0 12px 30px rgba(255,95,177,.35);cursor:pointer;letter-spacing:.3px;animation:pulse 1.8s infinite}.hint{font-size:11px;margin-top:14px;color:#ffdeef;opacity:.85}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+    .hero{width:100%;max-width:980px;text-align:center;padding-top:28px}.badge{display:inline-block;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:12px;color:#ffe8f4;backdrop-filter:blur(10px)}
+    h1{font-family:'Great Vibes',cursive;font-size:56px;margin:18px 0 8px;text-shadow:0 0 30px rgba(255,116,190,.55)}.lead{font-size:15px;color:#ffe9f5;line-height:1.8;max-width:640px;margin:0 auto 28px}
+    .photo-wrap{position:relative;margin:30px auto;max-width:390px;padding:26px;border-radius:34px;background:linear-gradient(145deg,rgba(255,255,255,.23),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.25);box-shadow:0 25px 70px rgba(0,0,0,.38),0 0 40px rgba(255,121,190,.24);backdrop-filter:blur(12px)}
+    .photo-wrap img{display:block;width:100%;border-radius:24px;border:7px solid rgba(255,238,248,.95);box-shadow:0 16px 45px rgba(0,0,0,.34)}
+    .flower-top,.flower-left,.flower-right,.flower-bottom{position:absolute;pointer-events:none;filter:drop-shadow(0 5px 8px rgba(0,0,0,.25));font-size:28px;text-shadow:0 0 12px rgba(255,255,255,.3)}
+    .flower-top{top:-22px;left:18px;right:18px;text-align:center;letter-spacing:5px}.flower-left{left:-22px;top:85px;bottom:80px;writing-mode:vertical-rl;letter-spacing:5px}.flower-right{right:-22px;top:85px;bottom:80px;writing-mode:vertical-rl;letter-spacing:5px}.flower-bottom{bottom:-21px;left:0;right:0;text-align:center;letter-spacing:7px}
+    .music-card{margin:24px auto 0;max-width:390px;padding:14px 18px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;gap:12px;text-align:left;backdrop-filter:blur(10px)}.disc{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,#fff 5%,#ff8fc7 8%,#8e2c78 55%,#ffd2e7 56%);animation:spin 4s linear infinite}.music-card small{color:#ffe6f2}.music-card b{display:block;color:#fff}@keyframes spin{to{transform:rotate(360deg)}}
+    .letter-section{padding:38px 18px 80px;position:relative;z-index:2}.letter-card{max-width:830px;margin:auto;border-radius:34px;padding:28px 20px;background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.23);box-shadow:0 24px 70px rgba(0,0,0,.35);backdrop-filter:blur(16px);position:relative;overflow:hidden}.letter-card:before{content:"🌸 🌷 🌹 💗 🌸 🌷 🌹 💗";position:absolute;top:13px;left:0;right:0;text-align:center;letter-spacing:9px;opacity:.55;font-size:24px}.letter-card:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 25%,rgba(255,182,217,.18),transparent 24%),radial-gradient(circle at 85% 65%,rgba(255,232,175,.13),transparent 28%);pointer-events:none}
+    .letter-inner{position:relative;z-index:1;margin-top:20px;padding:20px 16px;border-radius:28px;background:rgba(255,244,250,.92);color:#60204b;text-align:left;line-height:1.95;font-size:15px;box-shadow:inset 0 0 25px rgba(255,170,213,.16)}.letter-inner h2{font-family:'Great Vibes',cursive;text-align:center;font-size:42px;color:#b83f86;margin-bottom:10px}.letter-inner p{margin:0 0 16px}.signature{text-align:right;font-family:'Great Vibes',cursive;font-size:33px;color:#b83f86;margin-top:18px}
+    .closing{text-align:center;margin:34px auto 0;max-width:700px;color:#ffe8f5;line-height:1.9}.closing h2{font-family:'Great Vibes',cursive;font-size:46px;margin-bottom:10px}.heartline{font-size:28px;margin:16px 0;letter-spacing:8px}
+    .petal,.heart{position:fixed;top:-40px;z-index:1;pointer-events:none;animation:fall linear forwards}.petal{font-size:22px;opacity:.8}.heart{font-size:15px;opacity:.65}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.05}}
+    .reveal{opacity:0;transform:translateY(26px);transition:1s ease}.reveal.show{opacity:1;transform:translateY(0)}
+    @media (max-width:520px){h1{font-size:46px}.script{font-size:43px}.title{font-size:24px}.photo-wrap{max-width:330px;padding:22px}.flower-left{left:-12px}.flower-right{right:-12px}.letter-inner{font-size:14px;padding:18px 14px}.letter-inner h2{font-size:37px}}
+  </style>
+</head>
+<body>
+  <audio id="bgMusic" loop preload="auto"><source src="music.mp3" type="audio/mpeg"></audio>
+  <div id="opening" class="opening">
+    <div class="open-card">
+      <div class="script">Untuk Nameca</div>
+      <div class="title">sebuah pesan kecil dari hati</div>
+      <p class="subtitle">Ada banyak kata yang mungkin belum sempat tersampaikan. Hari ini, biarkan halaman kecil ini mewakili rasa terima kasih, doa, dan perhatian yang tulus untukmu.</p>
+      <button id="openBtn">Buka Pesan ❤️</button>
+      <div class="hint">sekali sentuh, musik dan pesan akan terbuka</div>
+    </div>
+  </div>
+
+  <main id="content" style="display:none">
+    <section class="screen">
+      <div class="hero reveal">
+        <span class="badge">🌸 special page for someone special 🌸</span>
+        <h1>Nameca Theresya</h1>
+        <p class="lead">Terima kasih sudah hadir ke dalam hidupku. Semoga halaman sederhana ini bisa membuatmu tersenyum, walau hanya sebentar.</p>
+        <div class="photo-wrap reveal">
+          <div class="flower-top">🌸🌷🌹💗🌹🌷🌸</div>
+          <div class="flower-left">🌸🌷🌿🌹💗🌿🌷🌸</div>
+          <div class="flower-right">🌸🌷🌿💗🌹🌿🌷🌸</div>
+          <img src="nameca.jpg" alt="Nameca Theresya">
+          <div class="flower-bottom">🌷💗🌸🌹🌸💗🌷</div>
+        </div>
+        <div class="music-card reveal"><div class="disc"></div><div><small>now playing</small><b>Bergema Sampai Selamanya</b><small>Nadhif Basalamah</small></div></div>
+      </div>
+    </section>
+
+    <section class="letter-section">
+      <div class="letter-card reveal">
+        <div class="letter-inner">
+          <h2>Hai, Nameca Theresya</h2>
+          <p>Aku membuat halaman ini bukan karena aku paling pandai merangkai kata-kata, melainkan karena ada banyak hal yang ingin aku sampaikan kepadamu. Mungkin semuanya terlihat sederhana, hanya sebuah website kecil dengan lagu, bunga, dan tulisan. Tetapi percayalah, setiap bagian dari halaman ini dibuat dengan niat yang tulus.</p>
+          <p>Terima kasih karena sudah hadir ke dalam hidupku. Terima kasih karena tanpa kamu sadari, kehadiranmu pernah membuat hari-hariku terasa lebih hangat. Ada saat-saat ketika dunia terasa melelahkan, tetapi mengingatmu saja bisa membuat suasana menjadi sedikit lebih ringan. Hal-hal kecil tentangmu, caramu tersenyum, caramu bercerita, caramu hadir, semuanya punya tempat tersendiri di dalam ingatanku.</p>
+          <p>Aku bersyukur bisa mengenal seseorang sebaik dirimu. Kamu mungkin sering merasa biasa saja, tetapi bagiku kamu adalah seseorang yang punya arti. Kamu tidak harus menjadi sempurna untuk terlihat berharga. Kamu tidak harus selalu kuat untuk dianggap hebat. Kamu tetap berharga bahkan di hari-hari ketika kamu merasa lelah, tidak percaya diri, atau merasa semuanya tidak berjalan sesuai harapan.</p>
+          <p>Aku ingin kamu tahu bahwa aku bangga kepadamu. Bangga karena kamu tetap berusaha menjalani hari-harimu, meskipun tidak semua orang tahu apa yang sedang kamu rasakan. Bangga karena kamu masih bertahan, meski mungkin ada banyak hal yang pernah membuatmu ingin berhenti. Bangga karena kamu tetap menjadi dirimu sendiri dengan semua kelebihan, kekurangan, luka, dan impian yang kamu simpan.</p>
+          <p>Jangan menyerah mengejar mimpi-mimpimu, ya. Aku tahu mengejar mimpi itu tidak selalu mudah. Kadang jalannya terasa panjang, kadang hasilnya tidak langsung terlihat, kadang usaha yang sudah dilakukan seolah belum cukup. Tapi bukan berarti kamu gagal. Setiap langkah kecil yang kamu ambil tetap berarti. Setiap usaha yang kamu lakukan tetap membawa kamu lebih dekat ke masa depan yang kamu inginkan.</p>
+          <p>Kalau suatu hari kamu merasa capek, istirahatlah sebentar. Kalau kamu merasa sedih, tidak apa-apa untuk menangis. Kalau kamu merasa semuanya terlalu berat, ambil waktu untuk menenangkan diri. Tetapi setelah itu, tolong bangkit lagi pelan-pelan. Jangan biarkan rasa takut membuatmu berhenti. Jangan biarkan perkataan orang lain membuatmu meragukan dirimu sendiri. Kamu punya jalanmu sendiri, dan aku percaya kamu mampu melewatinya.</p>
+          <p>Aku percaya suatu hari nanti kamu akan sampai pada hal-hal indah yang selama ini kamu impikan. Mungkin bukan hari ini, mungkin bukan besok, tetapi selama kamu terus melangkah, semuanya akan menemukan waktunya. Jangan membandingkan prosesmu dengan orang lain. Bunga saja mekar di musim yang berbeda-beda, begitu juga manusia. Kamu tidak terlambat. Kamu hanya sedang tumbuh dengan caramu sendiri.</p>
+          <p>Selain itu, aku juga ingin mengingatkan satu hal yang sederhana tetapi penting: jangan sering telat makan, ya. Aku tahu kadang kamu sibuk, kadang terlalu fokus dengan sesuatu, atau mungkin malas makan karena mood sedang tidak baik. Tapi tubuhmu tetap perlu dijaga. Jangan tunggu sakit baru sadar pentingnya istirahat dan makan teratur. Kamu berharga, jadi tolong perlakukan dirimu dengan baik.</p>
+          <p>Makan yang cukup, minum air yang cukup, dan jangan terlalu memaksakan diri. Aku ingin kamu tetap sehat. Aku ingin kamu bisa tersenyum tanpa harus menyembunyikan rasa lelah terlalu lama. Aku ingin kamu bisa menikmati hari-harimu dengan hati yang lebih ringan. Kamu boleh kuat, tetapi kamu juga boleh istirahat. Kamu boleh berjuang, tetapi jangan lupa menjaga dirimu sendiri.</p>
+          <p>Terima kasih untuk semua hal kecil yang mungkin tidak kamu sadari pernah membuatku bahagia. Terima kasih untuk kehadiranmu, untuk cerita-ceritamu, untuk caramu menjadi bagian dari hidupku. Aku tidak tahu bagaimana masa depan akan berjalan, tetapi aku tahu satu hal: aku akan selalu mendoakan hal-hal baik untukmu.</p>
+          <p>Semoga langkahmu selalu dimudahkan. Semoga hatimu selalu dikuatkan. Semoga kamu selalu dikelilingi orang-orang yang tulus. Semoga mimpimu satu per satu menjadi nyata. Semoga kamu tidak pernah lupa bahwa kamu berarti, kamu berharga, dan kamu pantas mendapatkan kebahagiaan yang indah.</p>
+          <p>Jika suatu hari nanti kamu membuka halaman ini lagi, aku harap kamu tersenyum dan ingat bahwa pernah ada seseorang yang sangat bersyukur karena kamu hadir di hidupnya.</p>
+          <div class="signature">Terima kasih sudah hadir ❤️</div>
+        </div>
+      </div>
+      <div class="closing reveal">
+        <h2>For you, always</h2>
+        <p>Semoga lagu ini, bunga-bunga kecil ini, dan semua kata di dalamnya bisa menjadi pengingat bahwa kamu tidak sendirian dalam mengejar mimpi. Tetap jaga diri, tetap tersenyum, dan tetap percaya bahwa hal indah akan datang di waktu yang tepat.</p>
+        <div class="heartline">🌸 💗 🌷 💗 🌸</div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const btn=document.getElementById('openBtn'), opening=document.getElementById('opening'), content=document.getElementById('content'), music=document.getElementById('bgMusic');
+    btn.addEventListener('click', async()=>{content.style.display='block';opening.classList.add('hide');try{music.volume=.82;await music.play()}catch(e){}setTimeout(()=>window.scrollTo({top:0,behavior:'smooth'}),150);revealNow();});
+    function makeFalling(){const s=document.createElement('div');const hearts=['🌸','🌷','🌹','💮','💗','♡'];s.className=Math.random()>.75?'heart':'petal';s.textContent=hearts[Math.floor(Math.random()*hearts.length)];s.style.left=Math.random()*100+'vw';s.style.animationDuration=(5+Math.random()*7)+'s';s.style.fontSize=(14+Math.random()*18)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),12000)}
+    setInterval(makeFalling,240);
+    const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.14});
+    document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+    function revealNow(){document.querySelectorAll('.reveal').forEach((el,i)=>setTimeout(()=>el.classList.add('show'),i*180))}
+  </script>
+</body>
+</html>
